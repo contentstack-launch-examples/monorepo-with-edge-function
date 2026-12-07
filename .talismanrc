@@ -1,4 +1,6 @@
 fileignoreconfig:
+- filename: apps/eleventy-app/package-lock.json
+  checksum: 514d1ee5544e7af0e86f97d2d6ce398299299ac0d3cc7164eaf64dbaf24e21f0
 - filename: package-lock.json
   ignore_detectors:
   - filecontent
